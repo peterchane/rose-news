@@ -62,3 +62,9 @@ re-enable it. Don't add retries that fire on cosmetic problems.
 
 `feeds.txt`, `teams.txt`, `skip.txt`, `parsha.txt` at the repo root. The owner edits these
 directly — keep them readable and commented, and don't move settings into code.
+
+## The owner's preferences
+
+If `chat-history/README.md` exists (it's kept on the owner's Mac, out of git),
+read it before changing anything. It holds what Rose gets, what's blocked, and
+how the owner likes to work, carried over from the original build chat.
